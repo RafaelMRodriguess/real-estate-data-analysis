@@ -32,4 +32,4 @@ O projeto está disponível no notebook:
 `analise_de_imoveis.ipynb`
 
 ## Autor
--Rafael Rodrigues
+- Rafael Rodrigues
